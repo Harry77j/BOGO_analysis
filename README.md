@@ -20,6 +20,8 @@ If you use this code or the ORFeome reference file, please cite the associated p
 
 **Raw Sequencing Data:** [NCBI BioProject PRJNA1353565](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1353565)
 
+**Interactive Portal (GOF Atlas):** [https://harry77j.github.io/publications/bogo/](https://harry77j.github.io/publications/bogo/) — Explore gene overexpression / gain-of-function (GOF) chemotherapy response networks, HPA/TCGA context, and DepMap/PRISM correlations.
+
 ---
 
 ## 📁 Repository Contents
