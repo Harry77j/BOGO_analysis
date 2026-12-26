@@ -83,8 +83,3 @@ All hardcoded local paths in the code were replaced with portable forward-slash 
 - `data/RQ024478/...` — Bulk mRNA-seq data (Dox vs. DMSO)
 - `data/0.Main_Screening/...` — Figure 1–5 intermediate tables
 - `data/references/...` — scRNA-seq cell cycle gene list
-
-## Merged / Integrated Scripts
-
-- `FDR_v3` → integrated into `codes/01_ORFeome_Pipeline/ORFeome_Seq_Pipeline.html`
-- `Main2A_v2` + `comparison` → merged into `codes/03_Figure2/Fig2A_Elledge2019_ORF_Benchmark.html`
