@@ -53,8 +53,6 @@ BOGO_analysis/
     └── BOGO.yml                                     # Conda environment specification
 ```
 
-> **Note:** Fig. 4E (STRING PPI + Omics Visualizer) was generated in **Cytoscape v3.10.4**, and wet-lab / in vivo plots in Fig. 5A–L were generated in **GraphPad Prism**.
-
 ---
 
 ## 🛠️ Setup and Requirements
