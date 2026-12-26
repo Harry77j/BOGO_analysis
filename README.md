@@ -1,4 +1,4 @@
-# BOGO-Platform-Analyses: Code and ORFeome Reference File
+# BOGO_Analysis: Code and ORFeome Reference File
 
 This repository contains the analysis code (static HTML exports of Jupyter notebooks), computational environment definition, and the **ORFeome reference file** used in the study:
 
