@@ -128,7 +128,7 @@ If you use this code or the ORFeome reference file, please cite the associated p
 | **Code Archive (Zenodo)** | [`10.5281/zenodo.23964204`](https://doi.org/10.5281/zenodo.23964204) |
 | **Raw Sequencing Data (NCBI)** | [`PRJNA1353565`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1353565) |
 | **Interactive Portal (GOF Atlas)** | [`harry77j.github.io/publications/bogo/`](https://harry77j.github.io/publications/bogo/) |
-| **Related Benchmark Suite** | [`Harry77j/GOF_embedding`](https://github.com/Harry77j/GOF_embedding) |
+| **Related Benchmark Suite** | `Harry77j/GOF_embedding` *(coming soon — pending submission)* |
 
 ---
 
